@@ -2,12 +2,10 @@ package com.code.aseoha.client.renderers;
 
 import com.code.aseoha.aseoha;
 import com.code.aseoha.client.models.DavrosChairModel;
-import com.code.aseoha.entities.DavrosChair;
+import com.code.aseoha.core.minecraft.entities.DavrosChair;
 import net.minecraft.client.renderer.entity.EntityRendererManager;
 import net.minecraft.client.renderer.entity.MobRenderer;
 import net.minecraft.util.ResourceLocation;
-import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.api.distmarker.OnlyIn;
 import org.jetbrains.annotations.NotNull;
 
 public class DavrosChairRenderer extends MobRenderer<DavrosChair, DavrosChairModel<DavrosChair>> {

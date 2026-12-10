@@ -1,14 +1,13 @@
 package com.code.aseoha.events;
 
 import com.code.aseoha.Config;
-import com.code.aseoha.Helpers.IHelpWithConsole;
+import com.code.aseoha.core.interfaces.IHelpWithConsole;
 import com.code.aseoha.Helpers.KeyboardHelper;
-import com.code.aseoha.networking.Networking;
-import com.code.aseoha.networking.Packets.c2s.ExitRWFPacketC2S;
+import com.code.aseoha.core.networking.Networking;
+import com.code.aseoha.core.networking.Packets.c2s.ExitRWFPacketC2S;
 import net.minecraft.client.Minecraft;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.api.distmarker.OnlyIn;
 import net.minecraftforge.client.event.InputEvent;
 import net.minecraftforge.client.event.sound.PlaySoundEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;

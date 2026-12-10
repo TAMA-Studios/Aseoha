@@ -1,6 +1,6 @@
 package com.code.aseoha.mixin;
 
-import com.code.aseoha.Helpers.IHelpWithExterior;
+import com.code.aseoha.core.interfaces.IHelpWithExterior;
 import net.minecraft.block.BlockState;
 import net.minecraft.nbt.CompoundNBT;
 import net.minecraft.tileentity.ITickableTileEntity;

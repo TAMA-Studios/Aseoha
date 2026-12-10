@@ -191,7 +191,7 @@ public class TACommonEventsMixin {
     }
 
     static {
-        aseoha.LOGGER.info("If you see an error after this message, and you DON'T have Temporal Additions installed, you can ignore it.");
+        aseoha.LOGGER.info("If you see an error after this message, and you DON'T have Temporal Additions installed, you can ignore it.\nIf the game crashes due to that error though, try installing TA then see if it persists");
     }
 
 }

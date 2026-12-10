@@ -4,7 +4,7 @@ package com.code.aseoha.client.models.consoles;// Made with Blockbench 4.10.4
 
 
 import com.code.aseoha.Helpers.TARDISHelper;
-import com.code.aseoha.tileentities.consoles.BlueMarbleTile;
+import com.code.aseoha.core.minecraft.tileentities.consoles.BlueMarbleTile;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;
 import net.minecraft.client.renderer.entity.model.EntityModel;

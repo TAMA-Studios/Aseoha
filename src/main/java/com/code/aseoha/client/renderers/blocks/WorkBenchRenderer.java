@@ -1,7 +1,7 @@
 package com.code.aseoha.client.renderers.blocks;
 
-import com.code.aseoha.WorkBench.WorkBenchRecipeHandler;
-import com.code.aseoha.tileentities.blocks.WorkbenchTile;
+import com.code.aseoha.core.WorkBench.WorkBenchRecipeHandler;
+import com.code.aseoha.core.minecraft.tileentities.blocks.WorkbenchTile;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.IRenderTypeBuffer;
@@ -10,8 +10,6 @@ import net.minecraft.client.renderer.tileentity.TileEntityRenderer;
 import net.minecraft.client.renderer.tileentity.TileEntityRendererDispatcher;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.math.vector.Vector3f;
-import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.api.distmarker.OnlyIn;
 import org.jetbrains.annotations.NotNull;
 
 public class WorkBenchRenderer extends TileEntityRenderer<WorkbenchTile> {

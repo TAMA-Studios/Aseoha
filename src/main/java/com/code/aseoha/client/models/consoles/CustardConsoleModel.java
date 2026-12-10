@@ -3,7 +3,7 @@ package com.code.aseoha.client.models.consoles;// Made with Blockbench 4.10.0-be
 // Paste this class into your mod and generate all required imports
 
 
-import com.code.aseoha.tileentities.consoles.CustardConsoleTile;
+import com.code.aseoha.core.minecraft.tileentities.consoles.CustardConsoleTile;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;
 import net.minecraft.client.renderer.model.ModelRenderer;

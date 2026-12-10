@@ -1,11 +1,8 @@
 package com.code.aseoha.mixin;
 
-import com.code.aseoha.Helpers.IHelpWithBrokenExteriorType;
-import com.code.aseoha.Helpers.IHelpWithConsole;
-import com.code.aseoha.Helpers.IHelpWithExterior;
-import com.code.aseoha.Helpers.IHelpWithPlayerEntity;
+import com.code.aseoha.core.interfaces.IHelpWithBrokenExteriorType;
+import com.code.aseoha.core.interfaces.IHelpWithConsole;
 import com.code.aseoha.aseoha;
-import com.code.aseoha.misc.Pilot;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.util.Direction;
 import net.minecraft.util.math.BlockPos;

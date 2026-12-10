@@ -1,6 +1,6 @@
 package com.code.aseoha.mixin;
 
-import com.code.aseoha.Helpers.IHelpWithExterior;
+import com.code.aseoha.core.interfaces.IHelpWithExterior;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.tileentity.TileEntity;

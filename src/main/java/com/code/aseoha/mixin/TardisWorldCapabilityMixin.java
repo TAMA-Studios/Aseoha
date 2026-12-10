@@ -1,7 +1,7 @@
 package com.code.aseoha.mixin;
 
-import com.code.aseoha.Helpers.IHelpWithTardisCap;
-import com.code.aseoha.misc.DynamicItemStackHandler;
+import com.code.aseoha.core.interfaces.IHelpWithTardisCap;
+import com.code.aseoha.core.misc.DynamicItemStackHandler;
 import lombok.Getter;
 import net.minecraft.nbt.CompoundNBT;
 import net.minecraft.world.World;

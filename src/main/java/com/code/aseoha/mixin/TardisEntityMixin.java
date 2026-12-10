@@ -1,48 +1,11 @@
 package com.code.aseoha.mixin;
 
-import com.code.aseoha.Helpers.IHelpWithConsole;
-import com.code.aseoha.Helpers.IHelpWithTardisEntity;
-import com.code.aseoha.Helpers.MiscHelper;
-import com.code.aseoha.Helpers.PlayerHelper;
-import com.code.aseoha.aseoha;
-import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
-import com.llamalad7.mixinextras.injector.ModifyReceiver;
-import com.llamalad7.mixinextras.injector.ModifyReturnValue;
+import com.code.aseoha.core.interfaces.IHelpWithTardisEntity;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityType;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.player.ServerPlayerEntity;
-import net.minecraft.network.play.server.SEntityVelocityPacket;
-import net.minecraft.tileentity.TileEntity;
-import net.minecraft.util.ActionResultType;
-import net.minecraft.util.Hand;
-import net.minecraft.util.concurrent.TickDelayedTask;
-import net.minecraft.util.math.vector.Vector3d;
 import net.minecraft.world.World;
-import net.minecraft.world.server.ServerWorld;
-import net.minecraftforge.api.distmarker.Dist;
-import net.tardis.mod.client.ClientHelper;
-import net.tardis.mod.controls.ThrottleControl;
-import net.tardis.mod.entity.DoorEntity;
 import net.tardis.mod.entity.TardisEntity;
-import net.tardis.mod.exterior.AbstractExterior;
-import net.tardis.mod.helper.TardisHelper;
-import net.tardis.mod.helper.WorldHelper;
-import net.tardis.mod.tileentities.ConsoleTile;
-import net.tardis.mod.tileentities.exteriors.ExteriorTile;
-import org.jetbrains.annotations.NotNull;
 import org.spongepowered.asm.mixin.Mixin;
-import org.spongepowered.asm.mixin.Overwrite;
-import org.spongepowered.asm.mixin.Shadow;
-import org.spongepowered.asm.mixin.injection.At;
-import org.spongepowered.asm.mixin.injection.Inject;
-import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
-import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
-
-import javax.annotation.Nullable;
-import java.util.Objects;
-
-import static org.jline.terminal.MouseEvent.Modifier.Shift;
 
 @Mixin(TardisEntity.class)
 public abstract class TardisEntityMixin extends Entity implements IHelpWithTardisEntity {

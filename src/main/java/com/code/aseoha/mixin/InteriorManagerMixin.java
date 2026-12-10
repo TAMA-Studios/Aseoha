@@ -1,7 +1,6 @@
 package com.code.aseoha.mixin;
 
-import com.code.aseoha.aseoha;
-import com.code.aseoha.Helpers.IHelpWithExterior;
+import com.code.aseoha.core.interfaces.IHelpWithExterior;
 import net.minecraft.nbt.CompoundNBT;
 import net.minecraftforge.common.util.INBTSerializable;
 import net.tardis.mod.misc.ITickable;

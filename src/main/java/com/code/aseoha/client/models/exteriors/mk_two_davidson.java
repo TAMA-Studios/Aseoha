@@ -1,7 +1,7 @@
 package com.code.aseoha.client.models.exteriors;// Made with Blockbench 4.11.1
 // Exported for Minecraft version 1.15 - 1.16 with Mojang mappings
 // Paste this class into your mod and generate all required imports
-import com.code.aseoha.enums.EnumDoorTypes;
+import com.code.aseoha.core.enums.EnumDoorTypes;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;
 import net.minecraft.client.renderer.model.ModelRenderer;

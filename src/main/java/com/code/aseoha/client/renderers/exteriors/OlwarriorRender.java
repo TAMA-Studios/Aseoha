@@ -1,7 +1,7 @@
 package com.code.aseoha.client.renderers.exteriors;
 
 import com.code.aseoha.client.models.exteriors.OlwarriorExterior;
-import com.code.aseoha.tileentities.exteriors.OlwarriorTile;
+import com.code.aseoha.core.minecraft.tileentities.exteriors.OlwarriorTile;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;
 import net.minecraft.client.renderer.IRenderTypeBuffer;

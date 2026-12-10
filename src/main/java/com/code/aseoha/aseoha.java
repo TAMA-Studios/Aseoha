@@ -1,11 +1,14 @@
 package com.code.aseoha;
 
-import com.code.aseoha.DataGen.*;
-import com.code.aseoha.WorkBench.WorkBenchRecipeHandler;
-import com.code.aseoha.block.AseohaBlocks;
-import com.code.aseoha.capabilities.IOverworldCapability;
-import com.code.aseoha.capabilities.OverworldCapability;
-import com.code.aseoha.capabilities.OverworldCapabilityStorage;
+import com.code.aseoha.core.registries.not_forge.*;
+import com.code.aseoha.server.datagen.*;
+import com.code.aseoha.core.WorkBench.WorkBenchRecipeHandler;
+import com.code.aseoha.core.registries.forge.AseohaBlocks;
+import com.code.aseoha.server.STConfiguredStructures;
+import com.code.aseoha.server.STStructures;
+import com.code.aseoha.server.capabilities.IOverworldCapability;
+import com.code.aseoha.server.capabilities.OverworldCapability;
+import com.code.aseoha.server.capabilities.OverworldCapabilityStorage;
 import com.code.aseoha.client.Sounds;
 import com.code.aseoha.client.renderers.DavrosChairRenderer;
 import com.code.aseoha.client.renderers.blocks.EOHRenderer;
@@ -17,25 +20,24 @@ import com.code.aseoha.client.renderers.sky.GallifreySkyProperty;
 import com.code.aseoha.client.renderers.sky.KlomSkyProperty;
 import com.code.aseoha.client.renderers.sky.RaxicoricofallapitoriusSkyProperty;
 import com.code.aseoha.client.renderers.wallerender;
-import com.code.aseoha.commands.Commands;
-import com.code.aseoha.compat.NoProjectTARDISBlocks;
-import com.code.aseoha.compat.NoTadditionsItems;
-import com.code.aseoha.entities.ModEntityTypes;
-import com.code.aseoha.fluid.ModFluids;
-import com.code.aseoha.integration.tadditions.TAWorkbenchRecipes;
-import com.code.aseoha.items.AseohaItems;
-import com.code.aseoha.misc.AseohaDimensions;
-import com.code.aseoha.misc.Loot;
-import com.code.aseoha.misc.VortexVariant;
-import com.code.aseoha.networking.Networking;
-import com.code.aseoha.protocol.RegisterProtocols;
-import com.code.aseoha.registries.*;
-import com.code.aseoha.threads.K9TickThread;
-import com.code.aseoha.threads.LivingTickThread;
-import com.code.aseoha.threads.TickThread;
-import com.code.aseoha.tileentities.AseohaTiles;
-import com.code.aseoha.upgrades.RegisterUpgrades;
-import com.code.aseoha.world.biome.surface.SurfaceBuilder;
+import com.code.aseoha.server.commands.Commands;
+import com.code.aseoha.core.compat.NoProjectTARDISBlocks;
+import com.code.aseoha.core.compat.NoTadditionsItems;
+import com.code.aseoha.core.registries.forge.AseohaEntityTypes;
+import com.code.aseoha.core.registries.forge.AseohaFluids;
+import com.code.aseoha.core.compat.tadditions.TAWorkbenchRecipes;
+import com.code.aseoha.core.registries.forge.AseohaItems;
+import com.code.aseoha.server.AseohaDimensions;
+import com.code.aseoha.server.Loot;
+import com.code.aseoha.core.misc.VortexVariant;
+import com.code.aseoha.core.networking.Networking;
+import com.code.aseoha.core.tardis.protocol.RegisterProtocols;
+import com.code.aseoha.core.threads.K9TickThread;
+import com.code.aseoha.core.threads.LivingTickThread;
+import com.code.aseoha.core.threads.TickThread;
+import com.code.aseoha.core.registries.forge.AseohaTiles;
+import com.code.aseoha.core.tardis.upgrades.RegisterUpgrades;
+import com.code.aseoha.server.world.biome.surface.SurfaceBuilder;
 import com.mojang.serialization.Codec;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.RenderTypeLookup;
@@ -102,7 +104,7 @@ public class aseoha {
         AseohaBlocks.register(modBus);
         AseohaItems.register(modBus);
         AseohaItems.ARMOR_ITEMS.register(modBus);
-        ModFluids.register(modBus);
+        AseohaFluids.register(modBus);
 
         if (!(ModList.get().isLoaded("tadditions"))) {
             NoTadditionsItems.register(modBus);
@@ -118,7 +120,7 @@ public class aseoha {
         AseohaTiles.TILES.register(modBus);
         ControlsRegistry.CUSTOM_CONTROLS.register(modBus);
         Sounds.SOUNDS.register(modBus);
-        ModEntityTypes.register(modBus);
+        AseohaEntityTypes.register(modBus);
         RegisterFlightEvent.FLIGHT_EVENTS.register(modBus);
         RegisterUpgrades.UPGRADES.register(modBus);
         SoundSchemeRegister.SOUND_SCHEMES.register(modBus);
@@ -220,9 +222,9 @@ public class aseoha {
         RenderTypeLookup.setRenderLayer(AseohaBlocks.HARMONIC_PILLAR.get(), RenderType.translucent());
         RenderTypeLookup.setRenderLayer(AseohaBlocks.WORKBENCH.get(), RenderType.cutout());
 
-        RenderTypeLookup.setRenderLayer(ModFluids.LATINUM_FLUID.get(), RenderType.translucent());
-        RenderTypeLookup.setRenderLayer(ModFluids.LATINUM_FLOWING.get(), RenderType.translucent());
-        RenderTypeLookup.setRenderLayer(ModFluids.LATINUM_BLOCK.get(), RenderType.translucent());
+        RenderTypeLookup.setRenderLayer(AseohaFluids.LATINUM_FLUID.get(), RenderType.translucent());
+        RenderTypeLookup.setRenderLayer(AseohaFluids.LATINUM_FLOWING.get(), RenderType.translucent());
+        RenderTypeLookup.setRenderLayer(AseohaFluids.LATINUM_BLOCK.get(), RenderType.translucent());
 
 
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// CONSOLES
@@ -257,9 +259,9 @@ public class aseoha {
 
 //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// ENTITIES
 
-        RenderingRegistry.registerEntityRenderingHandler(ModEntityTypes.K9.get(), k9render::new);
-        RenderingRegistry.registerEntityRenderingHandler(ModEntityTypes.WALLE.get(), wallerender::new);
-        RenderingRegistry.registerEntityRenderingHandler(ModEntityTypes.DAVROS_CHAIR.get(), DavrosChairRenderer::new);
+        RenderingRegistry.registerEntityRenderingHandler(AseohaEntityTypes.K9.get(), k9render::new);
+        RenderingRegistry.registerEntityRenderingHandler(AseohaEntityTypes.WALLE.get(), wallerender::new);
+        RenderingRegistry.registerEntityRenderingHandler(AseohaEntityTypes.DAVROS_CHAIR.get(), DavrosChairRenderer::new);
 
 
         AseohaDimensions.registerNoiseSettings();

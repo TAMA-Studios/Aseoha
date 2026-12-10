@@ -2,13 +2,11 @@ package com.code.aseoha.client.models.consoles;
 // Made with Blockbench 4.10.4
 // Exported for Minecraft version 1.15 - 1.16 with Mojang mappings
 
-import com.code.aseoha.tileentities.consoles.HartnellConsoleTile;
+import com.code.aseoha.core.minecraft.tileentities.consoles.HartnellConsoleTile;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;
-import net.minecraft.client.renderer.entity.model.EntityModel;
 import net.minecraft.client.renderer.model.ModelRenderer;
 import net.minecraft.entity.Entity;
-import net.minecraft.util.Hand;
 import net.tardis.mod.client.models.LightModelRenderer;
 import net.tardis.mod.client.models.consoles.AbstractConsoleEntityModel;
 import net.tardis.mod.controls.*;

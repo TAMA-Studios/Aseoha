@@ -1,6 +1,6 @@
 package com.code.aseoha.mixin.client;
 
-import com.code.aseoha.entities.DavrosChair;
+import com.code.aseoha.core.minecraft.entities.DavrosChair;
 import net.minecraft.client.entity.player.AbstractClientPlayerEntity;
 import net.minecraft.client.renderer.entity.EntityRendererManager;
 import net.minecraft.client.renderer.entity.LivingRenderer;

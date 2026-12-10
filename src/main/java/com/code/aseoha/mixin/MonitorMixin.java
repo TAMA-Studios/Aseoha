@@ -1,7 +1,7 @@
 package com.code.aseoha.mixin;
 
-import com.code.aseoha.Helpers.IHelpWithMonitor;
-import com.code.aseoha.tileentities.consoles.CopperConsoleTile;
+import com.code.aseoha.core.interfaces.IHelpWithMonitor;
+import com.code.aseoha.core.minecraft.tileentities.consoles.CopperConsoleTile;
 import net.minecraft.nbt.CompoundNBT;
 import net.minecraft.util.math.vector.Vector3d;
 import net.tardis.mod.controls.MonitorControl;

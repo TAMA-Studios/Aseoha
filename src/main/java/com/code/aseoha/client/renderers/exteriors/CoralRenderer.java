@@ -1,7 +1,7 @@
 package com.code.aseoha.client.renderers.exteriors;
 
 import com.code.aseoha.client.models.exteriors.CoralExterior;
-import com.code.aseoha.tileentities.exteriors.CoralTile;
+import com.code.aseoha.core.minecraft.tileentities.exteriors.CoralTile;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;
 import net.minecraft.client.renderer.IRenderTypeBuffer;
@@ -10,7 +10,6 @@ import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.math.vector.Vector3f;
 import net.tardis.mod.client.TRenderTypes;
 import net.tardis.mod.client.renderers.exteriors.ExteriorRenderer;
-import net.tardis.mod.misc.WorldText;
 
 public class CoralRenderer extends ExteriorRenderer<CoralTile> {
     public static ResourceLocation TEXTURE = new ResourceLocation("aseoha", "textures/exteriors/coral.png");

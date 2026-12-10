@@ -2,12 +2,10 @@ package com.code.aseoha.client.renderers;
 
 import com.code.aseoha.aseoha;
 import com.code.aseoha.client.models.WalleModel;
-import com.code.aseoha.entities.Walle;
+import com.code.aseoha.core.minecraft.entities.Walle;
 import net.minecraft.client.renderer.entity.EntityRendererManager;
 import net.minecraft.client.renderer.entity.MobRenderer;
 import net.minecraft.util.ResourceLocation;
-import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.api.distmarker.OnlyIn;
 
 public class wallerender extends MobRenderer<Walle, WalleModel<Walle>>
 {

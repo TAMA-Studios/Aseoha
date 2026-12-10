@@ -1,21 +1,21 @@
 package com.code.aseoha.events;
 
 import com.code.aseoha.Constants;
-import com.code.aseoha.Helpers.IHelpWithConsole;
-import com.code.aseoha.Helpers.IHelpWithMonitor;
+import com.code.aseoha.core.interfaces.IHelpWithConsole;
+import com.code.aseoha.core.interfaces.IHelpWithMonitor;
 import com.code.aseoha.Helpers.PlayerHelper;
 import com.code.aseoha.Helpers.TARDISHelper;
 import com.code.aseoha.aseoha;
-import com.code.aseoha.capabilities.OverworldCapabilityProvider;
+import com.code.aseoha.core.registries.forge.AseohaItems;
+import com.code.aseoha.server.capabilities.OverworldCapabilityProvider;
 import com.code.aseoha.client.Sounds;
-import com.code.aseoha.commands.Commands;
-import com.code.aseoha.data.DataPackVortex;
-import com.code.aseoha.data.DataPackWorkbenchRecipe;
-import com.code.aseoha.entities.K9Entity;
-import com.code.aseoha.tileentities.consoles.CopperConsoleTile;
-import com.code.aseoha.upgrades.AutoStabilizer;
-import com.code.aseoha.upgrades.HADS;
-import lombok.SneakyThrows;
+import com.code.aseoha.server.commands.Commands;
+import com.code.aseoha.server.datapack.DataPackVortex;
+import com.code.aseoha.server.datapack.DataPackWorkbenchRecipe;
+import com.code.aseoha.core.minecraft.entities.K9Entity;
+import com.code.aseoha.core.minecraft.tileentities.consoles.CopperConsoleTile;
+import com.code.aseoha.core.tardis.upgrades.AutoStabilizer;
+import com.code.aseoha.core.tardis.upgrades.HADS;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
 import net.minecraft.entity.LivingEntity;
@@ -58,7 +58,7 @@ import java.util.Objects;
 import java.util.concurrent.atomic.AtomicReference;
 import java.util.stream.Collectors;
 
-import static com.code.aseoha.Helpers.IHelpWithMonitor.Aseoha$MonitorGetRot;
+import static com.code.aseoha.core.interfaces.IHelpWithMonitor.Aseoha$MonitorGetRot;
 
 //******************************Apparently canceling the flight event with the doors crashes the game when outside the TARDIS**********************************************/
 @SuppressWarnings("unused")
@@ -73,7 +73,7 @@ public class CommonEvents {
         if (zombie.getVehicle() instanceof net.minecraft.entity.passive.ChickenEntity) {
             if (event.getSource().getEntity() instanceof net.minecraft.entity.player.PlayerEntity) {
                 net.minecraft.entity.player.PlayerEntity player = (net.minecraft.entity.player.PlayerEntity) event.getSource().getEntity();
-                player.addItem(com.code.aseoha.items.AseohaItems.LAVA_CHICKEN_DISC.get().getDefaultInstance());
+                player.addItem(AseohaItems.LAVA_CHICKEN_DISC.get().getDefaultInstance());
             }
         }
     }

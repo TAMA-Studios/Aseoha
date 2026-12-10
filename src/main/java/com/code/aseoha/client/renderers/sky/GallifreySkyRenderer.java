@@ -1,7 +1,7 @@
 package com.code.aseoha.client.renderers.sky;
 
-import com.code.aseoha.misc.PlanetUVs;
-import com.code.aseoha.misc.Planets;
+import com.code.aseoha.client.PlanetUVs;
+import com.code.aseoha.client.Planets;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.platform.GlStateManager;
 import com.mojang.blaze3d.systems.RenderSystem;
@@ -15,11 +15,8 @@ import net.minecraft.client.world.ClientWorld;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.math.vector.Matrix4f;
 import net.minecraft.util.math.vector.Vector3f;
-import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.api.distmarker.OnlyIn;
 import net.minecraftforge.client.ISkyRenderHandler;
 import net.tardis.mod.Tardis;
-import net.tardis.mod.client.renderers.sky.MoonSkyRenderer;
 import org.jetbrains.annotations.NotNull;
 import org.lwjgl.opengl.GL11;
 

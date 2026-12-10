@@ -1,13 +1,13 @@
 package com.code.aseoha.mixin;
 
 import com.code.aseoha.Config;
-import com.code.aseoha.Helpers.IHelpWithConsole;
+import com.code.aseoha.core.interfaces.IHelpWithConsole;
 import com.code.aseoha.Helpers.TARDISHelper;
 import com.code.aseoha.aseoha;
-import com.code.aseoha.networking.Networking;
-import com.code.aseoha.networking.Packets.EnterRWFPacket;
-import com.code.aseoha.registries.ControlsRegistry;
-import com.code.aseoha.tileentities.blocks.EOHLinkTile;
+import com.code.aseoha.core.networking.Networking;
+import com.code.aseoha.core.networking.Packets.EnterRWFPacket;
+import com.code.aseoha.core.registries.not_forge.ControlsRegistry;
+import com.code.aseoha.core.minecraft.tileentities.blocks.EOHLinkTile;
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import net.minecraft.block.BlockState;
 import net.minecraft.entity.Entity;

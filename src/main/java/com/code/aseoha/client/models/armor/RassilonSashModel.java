@@ -3,7 +3,7 @@ package com.code.aseoha.client.models.armor;// Made with Blockbench 4.12.3
 // Paste this class into your mod and generate all required imports
 
 
-import com.code.aseoha.interfaces.IAmBoringBipedModelStuff;
+import com.code.aseoha.core.interfaces.IAmBoringBipedModelStuff;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;
 import lombok.Getter;

@@ -1,6 +1,6 @@
 package com.code.aseoha.mixin.client;
 
-import com.code.aseoha.Helpers.IHelpWithEntity;
+import com.code.aseoha.core.interfaces.IHelpWithEntity;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;
 import net.minecraft.client.Minecraft;

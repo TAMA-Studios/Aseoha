@@ -1,14 +1,7 @@
 package com.code.aseoha.mixin;
 
-import com.code.aseoha.Helpers.IHelpWithBrokenExteriorType;
+import com.code.aseoha.core.interfaces.IHelpWithBrokenExteriorType;
 import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.util.Direction;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.world.World;
-import net.minecraft.world.server.ServerWorld;
-import net.minecraftforge.registries.ForgeRegistryEntry;
-import net.tardis.mod.enums.EnumDoorState;
-import net.tardis.mod.helper.TardisHelper;
 import net.tardis.mod.misc.BrokenExteriorType;
 import net.tardis.mod.tileentities.BrokenExteriorTile;
 import org.spongepowered.asm.mixin.Mixin;

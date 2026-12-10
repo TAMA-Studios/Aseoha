@@ -1,7 +1,6 @@
 package com.code.aseoha.client.models.consoles;
 
-import com.code.aseoha.tileentities.consoles.CopperConsoleTile;
-import com.code.aseoha.tileentities.consoles.TakomakConsoleTile;
+import com.code.aseoha.core.minecraft.tileentities.consoles.TakomakConsoleTile;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;
 import net.minecraft.client.renderer.model.ModelRenderer;

@@ -1,11 +1,10 @@
 package com.code.aseoha.mixin;
 
-import com.code.aseoha.misc.ICapPlayer;
+import com.code.aseoha.core.interfaces.ICapPlayer;
 import net.minecraft.nbt.CompoundNBT;
 import net.minecraft.util.RegistryKey;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.registry.Registry;
-import net.minecraft.world.DimensionType;
 import net.minecraft.world.World;
 import net.tardis.mod.cap.entity.PlayerDataCapability;
 import org.spongepowered.asm.mixin.Mixin;

@@ -2,7 +2,7 @@ package com.code.aseoha.client.renderers.console;
 
 import com.code.aseoha.aseoha;
 import com.code.aseoha.client.models.consoles.BlueMarbleConsoleModel;
-import com.code.aseoha.tileentities.consoles.BlueMarbleTile;
+import com.code.aseoha.core.minecraft.tileentities.consoles.BlueMarbleTile;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.IRenderTypeBuffer;
@@ -13,11 +13,8 @@ import net.minecraft.client.renderer.tileentity.TileEntityRenderer;
 import net.minecraft.client.renderer.tileentity.TileEntityRendererDispatcher;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.math.vector.Vector3f;
-import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.api.distmarker.OnlyIn;
 import net.tardis.mod.controls.MonitorControl;
 import net.tardis.mod.helper.Helper;
-import org.apache.logging.log4j.core.pattern.AbstractStyleNameConverter;
 
 import static com.code.aseoha.client.renderers.exteriors.BrackolinRender.TEXT;
 

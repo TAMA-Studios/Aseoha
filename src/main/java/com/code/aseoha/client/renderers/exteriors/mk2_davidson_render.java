@@ -1,16 +1,12 @@
 package com.code.aseoha.client.renderers.exteriors;
 
-import com.code.aseoha.client.models.exteriors.AlfieHudolinExterior;
 import com.code.aseoha.client.models.exteriors.mk_two_davidson;
-import com.code.aseoha.tileentities.exteriors.AlfieHudolinTile;
-import com.code.aseoha.tileentities.exteriors.mk2_davidson;
+import com.code.aseoha.core.minecraft.tileentities.exteriors.mk2_davidson;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;
 import net.minecraft.client.renderer.IRenderTypeBuffer;
 import net.minecraft.client.renderer.tileentity.TileEntityRendererDispatcher;
 import net.minecraft.util.ResourceLocation;
-import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.api.distmarker.OnlyIn;
 import net.tardis.mod.client.TRenderTypes;
 import net.tardis.mod.client.renderers.exteriors.ExteriorRenderer;
 import net.tardis.mod.misc.WorldText;

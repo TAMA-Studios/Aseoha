@@ -28,7 +28,7 @@ public abstract class NameTagMixin extends Item {
         World worldIn = context.getLevel();
         ItemStack itemStack = context.getItemInHand();
         BlockState blockState = worldIn.getBlockState(context.getClickedPos());
-        if (itemStack.getItem() == Items.NAME_TAG && itemStack.hasCustomHoverName() && (blockState.getBlock() instanceof ConsoleBlock) || (blockState.getBlock() instanceof com.code.aseoha.block.ConsoleBlock)) {
+        if (itemStack.getItem() == Items.NAME_TAG && itemStack.hasCustomHoverName() && (blockState.getBlock() instanceof ConsoleBlock) || (blockState.getBlock() instanceof com.code.aseoha.core.minecraft.block.core.ConsoleBlock)) {
             worldIn.getCapability(Capabilities.TARDIS_DATA).ifPresent((tdata) -> setTardisName((TardisWorldCapability) tdata, itemStack.getHoverName().getString()));
             itemStack.shrink(1);
         }

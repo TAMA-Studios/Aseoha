@@ -7,7 +7,7 @@ import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;
 import net.minecraft.client.renderer.entity.model.EntityModel;
 import net.minecraft.client.renderer.model.ModelRenderer;
-import com.code.aseoha.entities.K9Entity;
+import com.code.aseoha.core.minecraft.entities.K9Entity;
 import net.minecraft.util.math.vector.Vector3f;
 
 public class k9model <T extends K9Entity> extends EntityModel<T> {

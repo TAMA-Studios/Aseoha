@@ -1,13 +1,11 @@
 package com.code.aseoha.client.renderers;
-import com.code.aseoha.entities.K9Entity;
+import com.code.aseoha.core.minecraft.entities.K9Entity;
 import com.code.aseoha.client.models.k9model;
 import com.code.aseoha.aseoha;
 
 import net.minecraft.client.renderer.entity.EntityRendererManager;
 import net.minecraft.client.renderer.entity.MobRenderer;
 import net.minecraft.util.ResourceLocation;
-import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.api.distmarker.OnlyIn;
 
 public class k9render extends MobRenderer<K9Entity, k9model<K9Entity>>
 {

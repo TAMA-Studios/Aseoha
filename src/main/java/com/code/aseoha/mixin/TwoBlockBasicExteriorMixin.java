@@ -1,7 +1,5 @@
 package com.code.aseoha.mixin;
 
-import com.code.aseoha.Helpers.IHelpWithConsole;
-import com.code.aseoha.Helpers.IHelpWithExterior;
 import net.minecraft.block.BlockState;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.RegistryKey;
@@ -9,7 +7,6 @@ import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
 import net.minecraft.world.server.ServerWorld;
-import net.tardis.mod.entity.TardisEntity;
 import net.tardis.mod.exterior.AbstractExterior;
 import net.tardis.mod.exterior.TwoBlockBasicExterior;
 import net.tardis.mod.misc.IDoorSoundScheme;

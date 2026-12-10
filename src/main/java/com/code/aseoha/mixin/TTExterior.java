@@ -1,6 +1,6 @@
 package com.code.aseoha.mixin;
 
-import com.code.aseoha.texturevariants.TextureVariants;
+import com.code.aseoha.core.tardis.texturevariants.TextureVariants;
 import net.minecraft.tileentity.TileEntityType;
 import net.tardis.mod.tileentities.exteriors.TTCapsuleExteriorTile;
 import org.spongepowered.asm.mixin.Mixin;

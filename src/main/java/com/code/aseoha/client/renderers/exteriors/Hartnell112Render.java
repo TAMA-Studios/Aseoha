@@ -1,7 +1,7 @@
 package com.code.aseoha.client.renderers.exteriors;
 
 import com.code.aseoha.client.models.exteriors.Hartnell112;
-import com.code.aseoha.tileentities.exteriors.Hartnell112Tile;
+import com.code.aseoha.core.minecraft.tileentities.exteriors.Hartnell112Tile;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;
 import net.minecraft.client.renderer.IRenderTypeBuffer;

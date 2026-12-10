@@ -3,7 +3,7 @@ package com.code.aseoha.client.models;// Made with Blockbench 4.10.3
 // Paste this class into your mod and generate all required imports
 
 
-import com.code.aseoha.entities.Walle;
+import com.code.aseoha.core.minecraft.entities.Walle;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;
 import net.minecraft.client.renderer.entity.model.EntityModel;

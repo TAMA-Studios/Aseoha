@@ -4,18 +4,16 @@ package com.code.aseoha.client.models.interiordoors;// Made with Blockbench 4.9.
 
 
 import com.code.aseoha.client.renderers.exteriors.OlwarriorRender;
-import com.code.aseoha.enums.EnumDoorTypes;
+import com.code.aseoha.core.enums.EnumDoorTypes;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.renderer.entity.model.EntityModel;
 import net.minecraft.client.renderer.model.ModelRenderer;
 import net.minecraft.entity.Entity;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.math.vector.Vector3f;
 import net.tardis.mod.cap.Capabilities;
 import net.tardis.mod.client.models.interiordoors.AbstractInteriorDoorModel;
-import net.tardis.mod.client.models.interiordoors.IInteriorDoorRenderer;
 import net.tardis.mod.client.renderers.boti.BOTIRenderer;
 import net.tardis.mod.client.renderers.boti.PortalInfo;
 import net.tardis.mod.client.renderers.entity.DoorRenderer;

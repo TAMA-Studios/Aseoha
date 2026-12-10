@@ -3,12 +3,10 @@ package com.code.aseoha.client.models.armor;// Made with Blockbench 4.10.4
 // Paste this class into your mod and generate all required imports
 
 
-import com.code.aseoha.interfaces.IAmBoringBipedModelStuff;
+import com.code.aseoha.core.interfaces.IAmBoringBipedModelStuff;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;
-import net.minecraft.client.renderer.entity.model.EntityModel;
 import net.minecraft.client.renderer.model.ModelRenderer;
-import net.minecraft.entity.Entity;
 import net.minecraft.entity.LivingEntity;
 import net.tardis.mod.client.models.entity.TBaseArmorModel;
 

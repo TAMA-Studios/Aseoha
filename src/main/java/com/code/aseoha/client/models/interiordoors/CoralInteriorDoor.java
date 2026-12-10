@@ -3,20 +3,16 @@ package com.code.aseoha.client.models.interiordoors;// Made with Blockbench 4.10
 // Paste this class into your mod and generate all required imports
 
 
-import com.code.aseoha.client.models.exteriors.CoralExterior;
 import com.code.aseoha.client.renderers.exteriors.CoralRenderer;
-import com.code.aseoha.enums.EnumDoorTypes;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.RenderType;
-import net.minecraft.client.renderer.entity.model.EntityModel;
 import net.minecraft.client.renderer.model.ModelRenderer;
 import net.minecraft.entity.Entity;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.math.vector.Vector3f;
 import net.tardis.mod.cap.Capabilities;
-import net.tardis.mod.client.TRenderTypes;
 import net.tardis.mod.client.models.interiordoors.AbstractInteriorDoorModel;
 import net.tardis.mod.client.renderers.boti.BOTIRenderer;
 import net.tardis.mod.client.renderers.boti.PortalInfo;
@@ -24,7 +20,6 @@ import net.tardis.mod.client.renderers.entity.DoorRenderer;
 import net.tardis.mod.entity.DoorEntity;
 import net.tardis.mod.enums.EnumDoorState;
 import net.tardis.mod.helper.WorldHelper;
-import net.tardis.mod.misc.IDoorType;
 
 public class CoralInteriorDoor extends AbstractInteriorDoorModel {
 	private final ModelRenderer LeftDoor;

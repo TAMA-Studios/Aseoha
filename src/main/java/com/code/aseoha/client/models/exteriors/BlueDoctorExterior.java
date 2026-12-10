@@ -4,7 +4,7 @@ package com.code.aseoha.client.models.exteriors;// Made with Blockbench 4.10.2
 
 
 import com.code.aseoha.client.renderers.exteriors.BlueDoctorRender;
-import com.code.aseoha.enums.EnumDoorTypes;
+import com.code.aseoha.core.enums.EnumDoorTypes;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;
 import net.minecraft.client.renderer.RenderType;

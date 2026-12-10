@@ -1,6 +1,6 @@
 package com.code.aseoha.mixin.client;
 
-import com.code.aseoha.Helpers.IHelpWithExterior;
+import com.code.aseoha.core.interfaces.IHelpWithExterior;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import net.tardis.mod.client.renderers.exteriors.ExteriorRenderer;
 import net.tardis.mod.tileentities.exteriors.ExteriorTile;

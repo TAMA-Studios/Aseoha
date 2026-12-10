@@ -1,7 +1,7 @@
 package com.code.aseoha.client.renderers.exteriors;
 
 import com.code.aseoha.client.models.exteriors.WhittakerModel;
-import com.code.aseoha.tileentities.exteriors.WhittakerTile;
+import com.code.aseoha.core.minecraft.tileentities.exteriors.WhittakerTile;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;
 import net.minecraft.client.renderer.IRenderTypeBuffer;

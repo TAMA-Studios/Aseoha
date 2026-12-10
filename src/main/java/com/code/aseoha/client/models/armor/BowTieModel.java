@@ -1,6 +1,6 @@
 package com.code.aseoha.client.models.armor;
 
-import com.code.aseoha.interfaces.IAmBoringBipedModelStuff;
+import com.code.aseoha.core.interfaces.IAmBoringBipedModelStuff;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;
 import net.minecraft.client.renderer.entity.model.BipedModel;

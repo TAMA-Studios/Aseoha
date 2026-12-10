@@ -2,7 +2,7 @@ package com.code.aseoha.client.screens;/*
 package com.code.aseoha.client.screens;
 
 import com.code.aseoha.aseoha;
-import com.code.aseoha.items.ModItems;
+import com.code.aseoha.core.minecraft.items.ModItems;
 import com.google.common.collect.ImmutableList;
 import com.google.common.collect.ImmutableList.Builder;
 import com.mojang.blaze3d.matrix.MatrixStack;

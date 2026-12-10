@@ -2,7 +2,7 @@ package com.code.aseoha.client.renderers.console;
 
 import com.code.aseoha.aseoha;
 import com.code.aseoha.client.models.consoles.BrackolinConsole;
-import com.code.aseoha.tileentities.consoles.BrackolinConsoleTile;
+import com.code.aseoha.core.minecraft.tileentities.consoles.BrackolinConsoleTile;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.IRenderTypeBuffer;
@@ -13,9 +13,6 @@ import net.minecraft.client.renderer.tileentity.TileEntityRenderer;
 import net.minecraft.client.renderer.tileentity.TileEntityRendererDispatcher;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.math.vector.Vector3f;
-import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.api.distmarker.OnlyIn;
-import net.tardis.mod.client.models.LightModelRenderer;
 import net.tardis.mod.controls.MonitorControl;
 import net.tardis.mod.helper.Helper;
 

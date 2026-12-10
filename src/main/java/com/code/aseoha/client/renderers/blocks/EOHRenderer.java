@@ -1,7 +1,7 @@
 package com.code.aseoha.client.renderers.blocks;
 
 import com.code.aseoha.client.models.blocks.EOHModel;
-import com.code.aseoha.tileentities.blocks.EOHLinkTile;
+import com.code.aseoha.core.minecraft.tileentities.blocks.EOHLinkTile;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.IRenderTypeBuffer;
@@ -13,8 +13,6 @@ import net.minecraft.client.renderer.tileentity.TileEntityRendererDispatcher;
 import net.minecraft.item.Items;
 import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.math.vector.Vector3f;
-import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.api.distmarker.OnlyIn;
 import org.jetbrains.annotations.NotNull;
 
 public class EOHRenderer extends TileEntityRenderer<EOHLinkTile> {

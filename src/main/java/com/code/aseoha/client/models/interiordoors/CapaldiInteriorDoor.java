@@ -4,8 +4,7 @@ package com.code.aseoha.client.models.interiordoors;// Made with Blockbench 4.10
 
 
 import com.code.aseoha.client.renderers.exteriors.CapaldiRender;
-import com.code.aseoha.client.renderers.exteriors.CoralRenderer;
-import com.code.aseoha.enums.EnumDoorTypes;
+import com.code.aseoha.core.enums.EnumDoorTypes;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;
 import net.minecraft.client.Minecraft;
@@ -21,9 +20,7 @@ import net.tardis.mod.client.renderers.boti.PortalInfo;
 import net.tardis.mod.client.renderers.entity.DoorRenderer;
 import net.tardis.mod.entity.DoorEntity;
 import net.tardis.mod.enums.EnumDoorState;
-import net.tardis.mod.helper.TardisHelper;
 import net.tardis.mod.helper.WorldHelper;
-import net.tardis.mod.tileentities.ConsoleTile;
 
 public class CapaldiInteriorDoor extends AbstractInteriorDoorModel {
 	private final ModelRenderer Shell;

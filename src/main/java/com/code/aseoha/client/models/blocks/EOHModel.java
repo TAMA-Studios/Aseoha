@@ -1,6 +1,6 @@
 package com.code.aseoha.client.models.blocks;
 
-import com.code.aseoha.tileentities.blocks.EOHLinkTile;
+import com.code.aseoha.core.minecraft.tileentities.blocks.EOHLinkTile;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;
 import net.minecraft.client.Minecraft;
