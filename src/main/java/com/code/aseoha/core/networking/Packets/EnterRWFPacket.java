@@ -1,6 +1,6 @@
 package com.code.aseoha.core.networking.Packets;
 
-import com.code.aseoha.Helpers.TARDISHelper;
+import com.code.aseoha.core.helpers.TARDISHelper;
 import net.minecraft.network.PacketBuffer;
 import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.ResourceLocation;

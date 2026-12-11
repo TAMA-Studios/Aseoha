@@ -1,7 +1,7 @@
 package com.code.aseoha.mixin.client;
 
 import com.code.aseoha.core.interfaces.IHelpWithConsole;
-import com.code.aseoha.Helpers.PlayerHelper;
+import com.code.aseoha.core.helpers.PlayerHelper;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.gui.widget.Widget;

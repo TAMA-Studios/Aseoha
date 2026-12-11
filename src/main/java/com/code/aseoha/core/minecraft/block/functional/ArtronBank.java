@@ -1,6 +1,6 @@
 package com.code.aseoha.core.minecraft.block.functional;
 
-import com.code.aseoha.Helpers.PlayerHelper;
+import com.code.aseoha.core.helpers.PlayerHelper;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockRenderType;
 import net.minecraft.block.BlockState;

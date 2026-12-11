@@ -2,7 +2,7 @@ package com.code.aseoha.mixin;
 
 import com.code.aseoha.Config;
 import com.code.aseoha.core.interfaces.IHelpWithConsole;
-import com.code.aseoha.Helpers.TARDISHelper;
+import com.code.aseoha.core.helpers.TARDISHelper;
 import com.code.aseoha.aseoha;
 import com.code.aseoha.core.networking.Networking;
 import com.code.aseoha.core.networking.Packets.EnterRWFPacket;

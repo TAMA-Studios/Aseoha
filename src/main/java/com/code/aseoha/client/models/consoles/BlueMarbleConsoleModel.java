@@ -3,7 +3,7 @@ package com.code.aseoha.client.models.consoles;// Made with Blockbench 4.10.4
 // Paste this class into your mod and generate all required imports
 
 
-import com.code.aseoha.Helpers.TARDISHelper;
+import com.code.aseoha.core.helpers.TARDISHelper;
 import com.code.aseoha.core.minecraft.tileentities.consoles.BlueMarbleTile;
 import com.mojang.blaze3d.matrix.MatrixStack;
 import com.mojang.blaze3d.vertex.IVertexBuilder;

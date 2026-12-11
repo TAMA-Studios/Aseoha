@@ -14,7 +14,7 @@ import net.tardis.mod.cap.TardisWorldCapability;
 import org.jetbrains.annotations.NotNull;
 import org.spongepowered.asm.mixin.Mixin;
 
-import static com.code.aseoha.Helpers.TARDISHelper.setTardisName;
+import static com.code.aseoha.core.helpers.TARDISHelper.setTardisName;
 
 
 @Mixin({NameTagItem.class})

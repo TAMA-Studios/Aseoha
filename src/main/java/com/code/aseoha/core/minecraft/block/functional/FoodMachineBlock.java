@@ -3,7 +3,7 @@ package com.code.aseoha.core.minecraft.block.functional;
 import java.util.List;
 import java.util.Objects;
 
-import com.code.aseoha.Helpers.KeyboardHelper;
+import com.code.aseoha.core.helpers.KeyboardHelper;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockRenderType;
 import net.minecraft.block.BlockState;

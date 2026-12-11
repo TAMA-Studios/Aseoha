@@ -3,7 +3,7 @@ package com.code.aseoha.core.minecraft.tileentities.blocks;
 import com.code.aseoha.aseoha;
 import com.code.aseoha.core.minecraft.block.functional.Coral;
 import com.code.aseoha.core.misc.PassNotNull;
-import com.code.aseoha.Helpers.TARDISHelper;
+import com.code.aseoha.core.helpers.TARDISHelper;
 import com.code.aseoha.core.registries.forge.AseohaTiles;
 import net.minecraft.block.BlockState;
 import net.minecraft.tileentity.ITickableTileEntity;

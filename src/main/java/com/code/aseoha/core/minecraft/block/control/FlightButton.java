@@ -1,6 +1,6 @@
 package com.code.aseoha.core.minecraft.block.control;
 
-import com.code.aseoha.Helpers.TARDISHelper;
+import com.code.aseoha.core.helpers.TARDISHelper;
 import net.minecraft.block.BlockState;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.util.ActionResultType;

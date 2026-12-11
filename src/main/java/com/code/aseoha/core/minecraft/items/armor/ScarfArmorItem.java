@@ -1,6 +1,6 @@
 package com.code.aseoha.core.minecraft.items.armor;
 
-import com.code.aseoha.Helpers.PlayerHelper;
+import com.code.aseoha.core.helpers.PlayerHelper;
 import com.code.aseoha.aseoha;
 import com.code.aseoha.client.models.armor.ScarfModel;
 import net.minecraft.client.renderer.entity.model.BipedModel;

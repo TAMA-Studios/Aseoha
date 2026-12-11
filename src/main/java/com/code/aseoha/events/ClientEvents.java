@@ -2,7 +2,7 @@ package com.code.aseoha.events;
 
 import com.code.aseoha.Config;
 import com.code.aseoha.core.interfaces.IHelpWithConsole;
-import com.code.aseoha.Helpers.KeyboardHelper;
+import com.code.aseoha.core.helpers.KeyboardHelper;
 import com.code.aseoha.core.networking.Networking;
 import com.code.aseoha.core.networking.Packets.c2s.ExitRWFPacketC2S;
 import net.minecraft.client.Minecraft;

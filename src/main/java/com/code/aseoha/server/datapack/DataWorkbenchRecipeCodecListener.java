@@ -5,7 +5,7 @@
 
 package com.code.aseoha.server.datapack;
 
-import com.code.aseoha.Helpers.MiscHelper;
+import com.code.aseoha.core.helpers.MiscHelper;
 import com.code.aseoha.aseoha;
 import com.google.gson.JsonElement;
 import com.mojang.serialization.Codec;
